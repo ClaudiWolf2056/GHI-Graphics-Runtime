@@ -1,0 +1,7 @@
+wut_gx2_check.txt
+wut_api_check.txt
+exp_0_2/build/
+exp_0_2/*.elf
+exp_0_2/*.rpx
+exp_0_2/*.wuhb
+exp_0_2/shaders/*.gsh

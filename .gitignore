@@ -5,3 +5,4 @@ exp_0_2/*.elf
 exp_0_2/*.rpx
 exp_0_2/*.wuhb
 exp_0_2/shaders/*.gsh
+hw_results/*.rgba

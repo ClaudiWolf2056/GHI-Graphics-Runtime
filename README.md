@@ -4,7 +4,7 @@ Repositorio experimental de investigación del runtime gráfico para Wii U (AMD 
 
 ## Hito actual: EXP 0.2 — Verificación real de píxeles en GX2
 
-- Estado: [AUTHORED] (pendiente de prueba previa en Cemu y validación [HW-VERIFIED] en Wii U física).
+- Estado: [HW-VERIFIED] (verificado en Wii U física bajo Aroma; FNV-1a 32=0x504f0ec7, 64=0xc1a772f291608507).
 - Shaders: microcódigo real de Latte ensamblado con latte-assembler (exp_0_2/shaders/tri.vsh y exp_0_2/shaders/tri.psh), sin placeholders.
 - Salida en SD:
   - sd:/ghi/exp_0_2.log (datos del hardware, configuración de superficies, caché/sincronización, hashes FNV-1a de 32 y 64 bits, bytes de muestra y conteo de colores distintos).

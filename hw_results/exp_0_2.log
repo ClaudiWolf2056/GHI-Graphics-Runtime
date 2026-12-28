@@ -1,0 +1,29 @@
+experiment_id=GHI-EXP-0.2
+build_id=exp_0_2-Dec 28 2026-10:15:07
+runtime_env=CAFE_OS_REAL_OR_AROMA
+classification=[PENDING_HW_INSPECTION]
+title_id=0x000500101004e000 sdk_version=0x00005144
+cpu_core_clock_hz=1243125000 bus_clock_hz=248625000
+endian_word=0x11223344 bytes=11 22 33 44 (BIG_ENDIAN)
+shader_source=latte-assembler_gsh shader_bytes=1576
+gx2_init=1
+shader_load=1 attr_pos=1 attr_col=1 fetch_shader=1
+rt_config=UNORM_R8_G8_B8_A8 w=256 h=256 pitch=256 tileMode=4 alignment=0x800 imageSize=262144 swizzle=0xd0000
+readback_config=UNORM_R8_G8_B8_A8 w=256 h=256 pitch=256 tileMode=1 alignment=0x100 imageSize=262144 method=GX2CopySurface_LINEAR_ALIGNED
+clear_status=SUBMITTED color_f=(0.125,0.250,0.500,1.000)
+triangle_status=SUBMITTED prim=TRIANGLES verts=3
+gpu_sync=GX2DrawDone cache_ops=GX2Invalidate(COLOR_BUFFER)+DCInvalidateRange
+hash_algorithm=FNV-1a-32(offset=0x811c9dc5,prime=0x01000193)+FNV-1a-64(offset=0xcbf29ce484222325,prime=0x100000001b3)
+hash_active_input_bytes=262144 padding_excluded=1
+fnv1a_32_active=0x504f0ec7
+fnv1a_64_active=0xc1a772f291608507
+hash_full_pitch_bytes=262144 fnv1a_32_full=0x504f0ec7
+px_0_0_bytes=20 40 80 ff u32=0x204080ff
+px_center_128_128_bytes=7f 3f 41 ff u32=0x7f3f41ff
+px_samples top(128,64)=0xe90a0cff botL(64,192)=0x14df0cff botR(192,192)=0x140ae0ff
+distinct_colors=11859 non_clear_pixels=11858 sentinel_0x55_pixels=0
+readback_result=PASS_VERIFIED_PIXELS
+final_result=SUCCESS
+sd_mount_call=1 sd_base=/vol/external01 mkdir_rc=-1 mkdir_errno=17
+raw_pixels_file=/vol/external01/ghi/exp_0_2_pixels.rgba bytes_written=262144 expected=262144 ok=1
+logger_init=1 sd_open=1 bytes_written=1587 messages_logged=29 footer_appended=1
